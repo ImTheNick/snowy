@@ -1,0 +1,4 @@
+snowy-update-v1
+version=0.14.3
+size=1748992
+sha256=971b9830ba6f03399dade44661ccb711e3048344a9a91dcac815b5948dbb086b
